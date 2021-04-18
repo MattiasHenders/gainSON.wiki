@@ -1,7 +1,8 @@
 # New Exercise Submission
 
-## Copy this text below and submit as an issue with the tag: **new exercise**
-## Any and all accepted exercises get added to the contributors list!
+Copy this text below and submit as an issue with the tag: **new exercise**
+
+Any and all accepted exercises get added to the contributors list!
 ___
 
 ```
